@@ -30,7 +30,8 @@ int main() {
 
   do {
     // Calculation of oxygen content using a formula
-    oxygenContent = sqrt(pow(10.0, -(31000.0 / temperature) + 12.152) / siliconContent);    cout << siliconContent << "   " << oxygenContent << endl;
+    oxygenContent = sqrt(pow(10.0, -(31000.0 / temperature) + 12.152) / siliconContent);
+    cout << siliconContent << "   " << oxygenContent << endl;
     siliconContent += smallStep;
     // Half a step margin because of double precision error
   } while (siliconContent < changePoint - smallStep / 2.0);
